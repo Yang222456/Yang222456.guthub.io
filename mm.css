@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "宋体", "微软雅黑", sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    padding: 30px 0;
+}
+
+/* 简历整体外框 */
+.resume-wrap {
+    width: 820px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 35px;
+    border: 2px solid #666;
+    border-radius: 8px;
+}
+
+/* 顶部标题+照片布局 */
+.resume-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #999;
+    padding-bottom: 15px;
+}
+
+.resume-main-title {
+    font-size: 30px;
+    text-align: center;
+    flex: 1;
+    letter-spacing: 4px;
+}
+
+/* 照片盒子样式 */
+.resume-img-box {
+    width: 120px;
+    height: 160px;
+    border: 1px solid #333;
+}
+.head-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 每个板块统一样式 */
+.resume-item {
+    border: 1px solid #888;
+    padding: 18px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+/* 板块小标题 */
+.item-title {
+    font-size: 18px;
+    background-color: #2c5282;
+    color: #fff;
+    display: inline-block;
+    padding: 4px 15px;
+    margin-bottom: 15px;
+    border-radius: 3px;
+}
+
+/* 基本信息排版 */
+.info-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 20px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* 文字填写区域 */
+.text-content {
+    min-height: 100px;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* 视频盒子样式 */
+.video-box {
+    text-align: center;
+}
+.self-video {
+    width: 500px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
